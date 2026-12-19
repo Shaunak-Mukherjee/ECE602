@@ -42,7 +42,7 @@ git clone https://github.com/Shaunak-Mukherjee/ECE602.git
 ## Academic Integrity
 
 This repository is intended for personal reference and educational purposes. The coursework contains my own submitted work and should not be treated as an official solution manual. Please follow your institution's academic integrity policies when using these materials.
+The Notebook is created by Gemini AI using Purdue class lectures. 
 
-## Author
 
-**[Shaunak Mukherjee](https://github.com/Shaunak-Mukherjee)**
+
