@@ -2,8 +2,7 @@
 
 **Purdue University | Graduate Electrical and Computer Engineering**
 
-A collection of my coursework, worked problem sets, and study notes for ECE 602. The repository focuses on the mathematical foundations of linear dynamical systems and modern state-space control theory, covering both continuous-time and discrete-time systems.
-
+A collection of my coursework, worked problem sets, and study notes for ECE 602. 
 ## Course Topics
 
 - State-space modeling and linear system representations
